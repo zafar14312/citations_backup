@@ -1,0 +1,3 @@
+id,backup_type,data_type,file_name,record_count,created_at,status,updated_at
+edfbcf5b-3467-4327-8ce8-f63c9ba0faf8,daily,csv_json,backup_2026-11-06,165,2026-11-06T09:00:04.747+00:00,completed,2026-11-06T09:00:11.255334+00:00
+376b450d-26b3-4355-84a3-c82fb5cfbbeb,daily,csv_json,backup_2026-11-13,165,2026-11-13T09:00:03.449+00:00,completed,2026-11-13T09:00:10.054875+00:00
