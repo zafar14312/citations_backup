@@ -72,3 +72,4 @@
 [2026-12-02T06:36:43.268Z] ========== CLEANUP END ==========
 [2026-12-16T19:19:20.905Z] ========== CLEANUP START ==========
 [2026-12-16T19:19:24.457Z] Token cleanup (15d): 6 expired tokens deleted
+[2026-12-16T19:19:27.798Z] Manifest cleanup (15d): Exported 2 records to manifest-logs/manifest_2026-12-16.csv and deleted from Supabase
