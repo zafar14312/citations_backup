@@ -80,3 +80,4 @@
 [2026-12-31T17:00:08.874Z] ========== CLEANUP END ==========
 [2027-01-01T17:09:12.701Z] ========== CLEANUP START ==========
 [2027-01-01T17:09:15.422Z] Token cleanup (15d): 0 expired tokens deleted
+[2027-01-01T17:09:17.152Z] Manifest cleanup (15d): No old records found
